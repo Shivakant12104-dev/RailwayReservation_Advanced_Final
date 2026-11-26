@@ -1,0 +1,41 @@
+# Ignore environment variables and secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/build/
+develop-eggs/
+dist/
+build/
+eggs/
+
+# Distribution / packaging
+.Python/
+venv/
+env/
+env.bak/
+env.cfg
+.venv/
+/dist
+/build
+egg-info/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store

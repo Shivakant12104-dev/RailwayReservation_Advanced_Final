@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #f4f7fb;
+  color: #14213d;
+}
+
+a {
+  textDecoration: none;
+  color: inherit;
+}
+
+/* Header/Navbar */
+header {
+  padding: 20px 5%;
+  background: #14213d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+/* Page Layout */
+.page-container {
+  maxWidth: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin: "-24px -24px 16px";
+  padding: 16px 0;
+  background: #f1f3f6;
+  font-size: 0.85rem;
+  textTransform: uppercase;
+  color: #7d8593;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  borderRadius: 8px;
+  fontSize: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary {
+  background: #14213d;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0f1c2c;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #14213d;
+  border: 1px solid #14213d;
+}
+
+.btn-secondary:hover {
+  background: #e94560;
+}
+
+.btn-danger {
+  background: #e94560;
+  color: white;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ccd3df;
+  borderRadius: 8px;
+  fontSize: 1rem;
+  marginBottom: 16px;
+}
+
+.input-error {
+  borderColor: #e94560;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  borderCollapse: collapse;
+  marginTop: 16px;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  border: 1px solid #ccd3df;
+  textAlign: left;
+  color: #14213d;
+}
+
+th {
+  background: #f1f3f6;
+  fontWeight: 500;
+  fontSize: 0.75rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav {
+    width: 100%;
+    justifyContent: space-between;
+  }
+}
